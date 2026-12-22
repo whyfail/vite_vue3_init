@@ -18,14 +18,14 @@
 
 | 类别     | 技术                          |
 | -------- | ----------------------------- |
-| 核心框架 | Vue 3.5.46 + TypeScript 6.0.3 |
-| 构建工具 | Vite 8.4.1                    |
+| 核心框架 | Vue 3.5.48 + TypeScript 6.0.3 |
+| 构建工具 | Vite 8.4.5                    |
 | UI 组件  | shadcn-vue + reka-ui          |
 | 样式     | Tailwind CSS v4               |
 | 图标     | Heroicons Vue + Lucide Vue    |
-| 路由     | Vue Router 5.6                |
+| 路由     | Vue Router 5.7                |
 | 状态     | Pinia 4                       |
-| 请求     | Axios 1.21.1                  |
+| 请求     | Axios 1.22.0                  |
 | 通知     | vue-sonner                    |
 
 运行时基线：Node.js 24 LTS（Krypton；支持范围 `>=24.15.0 <25`，推荐最新 24.x）。
@@ -84,7 +84,7 @@ pnpm build
 
 - Node.js 下限与 jsdom 的运行要求对齐为 24.15.0；CI 同时验证该最低版本与最新 24.x。
 - MSW 3 使用 ESM 和按能力拆分的导入入口；HTTP Mock 从 `msw/http` 导入，未匹配流量选项为 `onUnhandledFrame`。
-- TypeScript 保持 6.0.3：TypeScript 7.0 暂不提供编程式 API，`vue-tsc`/Volar 仍需 TypeScript 6 API。
+- TypeScript 保持 6.0.3：TypeScript parser peer 范围为 `>=4.8.4 <6.1.0`，`vue-tsc`/Volar 也依赖该兼容线，暂不采用 TypeScript 7.x。
 - `@types/node` 保持在 24.x，与 Node.js 24 LTS 运行时基线一致。
 
 ## 推荐后端模板
