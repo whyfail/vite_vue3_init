@@ -2,12 +2,10 @@
   "compilerOptions": {
     // 以下为可选配置，可提升兼容性
     "target": "ES6",
-    "baseUrl": "./",
     "module": "commonjs",
     "paths": {
-      "@/*": ["src/*"]
-    },
-    "allowSyntheticDefaultImports": true
+      "@/*": ["./src/*"]
+    }
   },
   "include": ["src/**/*"],
   "exclude": ["node_modules", "dist"]

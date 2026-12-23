@@ -1,14 +1,12 @@
 {
   "compilerOptions": {
     "composite": true,
-    "baseUrl": ".",
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "paths": {
-      "@/*": ["src/*"]
+      "@/*": ["./src/*"]
     },
-    "types": ["node"],
-    "allowSyntheticDefaultImports": true
+    "types": ["node"]
   },
   "include": ["vite.config.ts", "scripts/**/*.js"]
 }

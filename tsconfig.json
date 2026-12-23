@@ -3,12 +3,10 @@
     "target": "ES2022",
     "jsx": "preserve",
     "useDefineForClassFields": true,
-    "ignoreDeprecations": "6.0",
-    "baseUrl": ".",
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "paths": {
-      "@/*": ["src/*"]
+      "@/*": ["./src/*"]
     },
     "noEmit": true,
     "types": ["vite/client", "vitest/globals"],
